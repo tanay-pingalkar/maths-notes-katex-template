@@ -1,0 +1,21 @@
+{
+  "name": "linear-algebra",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "vite": "^7.0.4"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "katex": "^0.16.22",
+    "mathjax": "^3.2.2",
+    "tailwindcss": "^4.1.11"
+  }
+}
